@@ -1,17 +1,12 @@
-# Environnements virtuels
-.venv/
-venv/
-env/
-ENV/
-
 # Python
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
+.venv/
+venv/
 .ipynb_checkpoints/
-*.pyc
+.DS_Store
+# Logs and temporary files
+*.log
 
-# Variables d'environnement
-.env
-.env.local
+# Archive de livraison (générée localement)
+*.zip
